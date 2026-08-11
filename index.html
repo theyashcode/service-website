@@ -4,44 +4,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>figma to html</title>
+    <title>CodeWithYash | Software &amp; Web Solutions</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+<body>
+
+    <!-- SHUTTER -->
+    <div class="intro-shutter" id="introShutter">
+
+        <div class="shutter-brand">
+            <div class="shutter-logo">
+                Code<span>With</span>Yash
+            </div>
+
+            <p>SOFTWARE & WEB SOLUTIONS</p>
+
+            <button id="openWebsite" class="shutter-open-btn">
+                <span>OPEN WEBSITE</span>
+                <i>↓</i>
+            </button>
+        </div>
+
+        <div class="shutter-lines" id="shutterLines"></div>
+
+    </div>
+
+    
+
     <div class="wrap-1">
         <div class="container">
             <header>
                 <div class="row">
-                    <div class="col-3">
-                        <h1 hidden>IT SERVICE</h1>
+                    <div class="col-6 col-t-6">
+                        <a href="index.html" class="brand">Code<span>With</span>Yash</a>
                     </div>
-                    <div class="col-9">
-                        <nav>
-                            <ul class="flex align-right">
-                                <li><a href="">Home</a></li>
-                                <li><a href="">About us</a></li>
-                                <li><a href="">Portfolio</a></li>
-                                <li><a href="">Expertise</a></li>
-                                <li><a href="">Clients</a></li>
-                                <li><a href="">Services</a></li>
-                                <li><a href="">Contact US</a></li>
+                    <div class="col-6 col-t-6 flex align-right" style="align-items:center;">
+                        <button class="burger" aria-label="Menu"><span></span></button>
+                        <nav class="site-nav">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About us</a></li>
+                                <li><a href="portfolio.html">Portfolio</a></li>
+                                <li><a href="expertise.html">Expertise</a></li>
+                                <li><a href="clients.html">Clients</a></li>
+                                <li><a href="services.html">Services</a></li>
+                                <li><a href="contact.html">Contact US</a></li>
                             </ul>
                         </nav>
                     </div>
                 </div>
             </header>
+            <div class="nav-overlay"></div>
             <div class="banner" role="banner">
                 <div class="row">
-                    <div class="col-6 col-p-6">
-                        <h2>Software solution provides that help brands thrive and stand out</h2>
-                        <p>Since 2014, we have been exploring the world of design and development offering our expertise
-                            in web and mobile. It is perfect fusion of innovation, development and execution at one
-                            place.</p>
-                        <a href="">EXPLORE MORE</a>
+                    <div class="col-6 col-t-12 col-p-12">
+                        <div class="eyebrow"><span class="dot"></span>Trusted by 780+ businesses across India</div>
+                        <h1>Software solutions that help Indian brands thrive and stand out</h1>
+                        <p>Since 2014, CodeWithYash has been building web and mobile products for startups and
+                            enterprises across Mumbai, Bengaluru, Delhi NCR and beyond &mdash; a true fusion of
+                            design, development and execution under one roof.</p>
+                        <div class="cta-row">
+                            <a href="contact.html" class="btn-primary">EXPLORE MORE</a>
+                            <a href="portfolio.html" class="btn-ghost">View Portfolio</a>
+                        </div>
+                        <div class="stats-inline">
+                            <div>
+                                <p><span data-count="12" data-suffix="+">12+</span></p>
+                                <p>Years of experience</p>
+                            </div>
+                            <div>
+                                <p><span data-count="780" data-suffix="+">780+</span></p>
+                                <p>Clients served</p>
+                            </div>
+                            <div>
+                                <p><span data-count="6" data-suffix="k+">6k+</span></p>
+                                <p>Projects delivered</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="col-6 col-p-6">
-                        <img src="img/service-icon.svg" alt="" width="535" height="499" class="img-resp">
+                    <div class="col-6 col-p-6 hero-art">
+                        <img src="img/service-icon.svg" alt="Software development illustration" width="535" height="499" class="img-resp float">
                     </div>
                 </div>
             </div>
@@ -52,67 +96,85 @@
     <div class="wrap-2">
         <div class="container">
             <section class="services">
-                <div class="heading text-center">
+                <div class="heading text-center reveal">
                     <h2>SERVICES</h2>
-                    <P>We provide All-in-one Solution</P>
-                    <p>for every IT job</p>
+                    <p>All-in-one IT solutions,<br>built for Indian businesses</p>
                 </div>
                 <div class="row">
-                    <div class="col-3 col-t-6">
-                        <div class="servicebox s1">
-                            <h3>SOFTWARE DEVELOPMENT</h3>
-                            <p>Posuere morbi leo urna molestie at elementum eu egestas.</p>
-                            <a href="">Learn more</a>
-                        </div>
-                    </div>
-                    <div class="col-3 col-t-6">
-                        <div class="servicebox s2">
-                            <h3>SOFTWARE DEVELOPMENT</h3>
-                            <p>Posuere morbi leo urna molestie at elementum eu egestas.</p>
-                            <a href="">Learn more</a>
-                        </div>
-                    </div>
-                    <div class="col-3 col-t-6">
-                        <div class="servicebox ">
-                            <h3>SOFTWARE DEVELOPMENT</h3>
-                            <p>Posuere morbi leo urna molestie at elementum eu egestas.</p>
-                            <a href="">Learn more</a>
-                        </div>
-                    </div>
-                    <div class="col-3 col-t-6">
-                        <div class="servicebox ">
-                            <h3>SOFTWARE DEVELOPMENT</h3>
-                            <p>Posuere morbi leo urna molestie at elementum eu egestas.</p>
-                            <a href="">Learn more</a>
-                        </div>
-                    </div>
-                </div>
+    <div class="col-3 col-t-6 col-p-12 reveal">
+        <div class="servicebox s1">
+            <div class="icon">01</div>
+            <h3>Software Development</h3>
+            <p>
+                Custom web apps, ERPs and internal tools engineered for scale
+                and built on modern stacks.
+            </p>
+            <a href="services.html">Learn more &rarr;</a>
+        </div>
+    </div>
+
+    <div class="col-3 col-t-6 col-p-12 reveal">
+        <div class="servicebox s2">
+            <div class="icon">02</div>
+            <h3>Mobile App Development</h3>
+            <p>
+                Android and iOS apps designed for the Indian market, from UPI
+                checkout to regional language support.
+            </p>
+            <a href="services.html">Learn more &rarr;</a>
+        </div>
+    </div>
+
+    <div class="col-3 col-t-6 col-p-12 reveal">
+        <div class="servicebox">
+            <div class="icon">03</div>
+            <h3>UI/UX Design</h3>
+            <p>
+                Interfaces that are clean, accessible and tuned to how your
+                customers actually use your product.
+            </p>
+            <a href="services.html">Learn more &rarr;</a>
+        </div>
+    </div>
+
+    <div class="col-3 col-t-6 col-p-12 reveal">
+        <div class="servicebox">
+            <div class="icon">04</div>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>
+                Deployment, monitoring and scaling on AWS and Azure with
+                zero-downtime releases.
+            </p>
+            <a href="services.html">Learn more &rarr;</a>
+        </div>
+    </div>
+</div>
             </section>
 
-            <div class="info">
+            <div class="info reveal">
                 <div class="row">
-                    <div class="col-3">
-                        <div class="info">
-                            <p>782</p>
-                            <p>WORLDWIDE CUSTOMERS</p>
+                    <div class="col-3 col-t-6 col-p-6">
+                        <div class="infobox">
+                            <p><span data-count="782">0</span></p>
+                            <p>Nationwide Customers</p>
                         </div>
                     </div>
-                    <div class="col-3">
-                        <div class="info">
-                            <p>6 k</p>
-                            <p>PROJECT DONE</p>
+                    <div class="col-3 col-t-6 col-p-6">
+                        <div class="infobox">
+                            <p><span data-count="6" data-suffix="k">0</span></p>
+                            <p>Projects Done</p>
                         </div>
                     </div>
-                    <div class="col-3">
-                        <div class="info">
-                            <p>5,896</p>
-                            <p>IT PRODUCTS</p>
+                    <div class="col-3 col-t-6 col-p-6">
+                        <div class="infobox">
+                            <p><span data-count="5896">0</span></p>
+                            <p>IT Products Shipped</p>
                         </div>
                     </div>
-                    <div class="col-3">
-                        <div class="info">
-                            <p>$ 890 K</p>
-                            <p>PROJECT SPEND</p>
+                    <div class="col-3 col-t-6 col-p-6">
+                        <div class="infobox">
+                            <p>&#8377; <span data-count="7" data-suffix=" Cr">0</span></p>
+                            <p>Project Spend Managed</p>
                         </div>
                     </div>
                 </div>
@@ -120,115 +182,117 @@
             <section class="about-us">
                 <div class="row">
                     <div class="col-6 col-t-12">
-                        <div class="heading ">
+                        <div class="heading reveal">
                             <h2>FEW WORDS ABOUT US</h2>
-                            <P>We Are Leader In It</P>
-                            <p>Solution</p>
+                            <p>We are a leading IT<br>solutions studio</p>
                         </div>
-                        <p class="text">Aliquam a diam gravida, pretium justo non, facilisis eros. Integer posuere
-                            semper condimentum. Praesent tortor dui, auctor a condimentum vitae, aliquam at quam. Lorem
-                            ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse consequat lacus a sapien
-                            pretium, sit amet finibus ex.</p>
-                        <div class="row">
-                            <div class="col-6">
+                        <p class="text reveal">CodeWithYash is a Pune-based software studio helping Indian brands
+                            launch reliable digital products. From D2C startups to logistics enterprises, we pair
+                            product thinking with clean engineering so every release ships on time and holds up
+                            under real traffic.</p>
+                        <div class="row reveal">
+                            <div class="col-6 col-p-12">
                                 <ul class="list">
-                                    <li>Quisque metus felis in dictum</li>
-                                    <li>Mauris sollicitudin nunc quis at</li>
+                                    <li>Dedicated project manager</li>
+                                    <li>Weekly progress demos</li>
                                 </ul>
                             </div>
-                            <div class="col-6">
+                            <div class="col-6 col-p-12">
                                 <ul class="list">
-                                    <li>Sed ac ligula nec felis modo</li>
-                                    <li>In massa erat, ac dictum alis</li>
+                                    <li>Source code ownership</li>
+                                    <li>Post-launch support plans</li>
                                 </ul>
                             </div>
                         </div>
                     </div>
-                    <div class="col-6  col-t-12">
-                        <img src="img/image.svg" alt="employeimage" class="img-resp">
+                    <div class="col-6 col-t-12 reveal">
+                        <div class="about-img-wrap">
+                            <img src="img/image.svg" alt="CodeWithYash team at work" class="img-resp">
+                            <div class="about-badge">
+                                <p>4.9 / 5</p>
+                                <p>Average client rating</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
             <section class="lovework">
-                <div class="heading text-center">
+                <div class="heading text-center reveal">
                     <h2>WE LOVE OUR WORK</h2>
-                    <P>FIND OUT MORE</P>
+                    <p>What drives CodeWithYash</p>
                 </div>
-                <div class="tab">
+                <div class="tab reveal">
                     <ul class="flex">
-                        <li class="flex active">
-                            <a class="vertical" href="">Our Mission</a>
+                        <li class="flex active" data-tab>
+                            <a class="vertical" href="#">Our Mission</a>
                             <div class="contant">
-                                <img src="img/lovework.svg" alt="employeimage" class="img-resp">
+                                <img src="img/lovework.svg" alt="Our mission" class="img-resp">
                                 <h3>Our Mission</h3>
-                                <p class="text">Integer non velit nec nunc pulvinar porttitor. Vivamus euismod, mauris
-                                    ac pellentesque commodo, est nunc dapibus metus, vel dapibus felis lacus sit amet
-                                    urna. Curabitur feugiat bibendum ex, id mollis enim sollicitudin dictum. Aenean
-                                    ullamcorper volutpat lacus.</p>
-                                <a class="more" href="">LEARN MORE</a>
+                                <p class="text">To make world-class software accessible to Indian businesses of
+                                    every size &mdash; from first-time founders in Tier-2 cities to established
+                                    enterprises modernising legacy systems. Every project is treated like our own
+                                    product.</p>
+                                <a class="more" href="about.html">LEARN MORE</a>
                             </div>
                         </li>
-                        <li class="flex ">
-                            <a class="vertical" href="">Our Company</a>
+                        <li class="flex" data-tab>
+                            <a class="vertical" href="#">Our Company</a>
                             <div class="contant">
-                                <img src="img/lovework.svg" alt="employeimage" class="img-resp">
-                                <h3>Our Mission</h3>
-                                <p class="text">Integer non velit nec nunc pulvinar porttitor. Vivamus euismod, mauris
-                                    ac pellentesque commodo, est nunc dapibus metus, vel dapibus felis lacus sit amet
-                                    urna. Curabitur feugiat bibendum ex, id mollis enim sollicitudin dictum. Aenean
-                                    ullamcorper volutpat lacus.</p>
-                                <a class="more" href="">LEARN MORE</a>
+                                <img src="img/lovework.svg" alt="Our company" class="img-resp">
+                                <h3>Our Company</h3>
+                                <p class="text">Founded in 2014 and headquartered in Pune, our team of 40+ engineers
+                                    and designers has shipped products across fintech, healthcare, retail and
+                                    logistics for clients across India.</p>
+                                <a class="more" href="about.html">LEARN MORE</a>
                             </div>
                         </li>
-                        <li class="flex ">
-                            <a class="vertical" href="">Our Customers</a>
+                        <li class="flex" data-tab>
+                            <a class="vertical" href="#">Our Customers</a>
                             <div class="contant">
-                                <img src="img/lovework.svg" alt="employeimage" class="img-resp">
-                                <h3>Our Mission</h3>
-                                <p class="text">Integer non velit nec nunc pulvinar porttitor. Vivamus euismod, mauris
-                                    ac pellentesque commodo, est nunc dapibus metus, vel dapibus felis lacus sit amet
-                                    urna. Curabitur feugiat bibendum ex, id mollis enim sollicitudin dictum. Aenean
-                                    ullamcorper volutpat lacus.</p>
-                                <a class="more" href="">LEARN MORE</a>
+                                <img src="img/lovework.svg" alt="Our customers" class="img-resp">
+                                <h3>Our Customers</h3>
+                                <p class="text">From bootstrapped startups to NSE-listed enterprises, our clients
+                                    stay with us for the long run &mdash; over 60% of our work comes from repeat
+                                    customers and referrals.</p>
+                                <a class="more" href="clients.html">LEARN MORE</a>
                             </div>
                         </li>
                     </ul>
                 </div>
             </section>
-            <section class="PROJECTS">
-                <div class="heading text-center">
+            <section class="testimonials-section">
+                <div class="heading text-center reveal">
                     <h2>TESTIMONIALS</h2>
-                    <P>Our successful clients</P>
+                    <p>Our successful clients</p>
                 </div>
                 <div class="row">
-                    <div class="col-4 col-t-12">
+                    <div class="col-4 col-t-12 reveal">
                         <div class="review">
                             <div class="rbody">
-                                <img src="img/qutt.svg" alt="qutt" width="76" height="54" loading="lazy" class="qutt" class="img-resp">
-                                <p>Nisl rhoncus mattis rhoncus urna neque viverra. Turpis egestas pretium
-                                    aenean pharetra magna ac placerat vestibulum.</p>
+                                <img src="img/qutt.svg" alt="quote" width="46" height="34" loading="lazy" class="img-resp">
+                                <p>CodeWithYash rebuilt our booking platform in under 10 weeks. Support since launch
+                                    has been outstanding.</p>
                                 <div class="rating">
                                     <span class="fill">&starf;</span>
                                     <span class="fill">&starf;</span>
                                     <span class="fill">&starf;</span>
                                     <span class="fill">&starf;</span>
-                                    <span>&starf;</span>
+                                    <span class="fill">&starf;</span>
                                 </div>
-                                <img src="img/woman_picture.svg"alt="woman" width="120" height="120" loading="lazy"
-                                    class="woman">
+                                <img src="img/yash.png" alt="yash" width="76" height="76" loading="lazy" class="woman">
                             </div>
                             <div class="rfooter">
-                                <h3>JULIA DOE</h3>
-                                <p>Businesswoman</p>
+                                <h3>Yash Chaudhary</h3>
+                                <p>Founder, Bengaluru</p>
                             </div>
                         </div>
                     </div>
-                    <div class="col-4 col-t-12">
+                    <div class="col-4 col-t-12 reveal">
                         <div class="review">
                             <div class="rbody">
-                                <img src="img/qutt.svg" alt="qutt" width="76" height="54" loading="lazy" class="img-resp">
-                                <p>Nisl rhoncus mattis rhoncus urna neque viverra. Turpis egestas pretium
-                                    aenean pharetra magna ac placerat vestibulum.</p>
+                                <img src="img/qutt.svg" alt="quote" width="46" height="34" loading="lazy" class="img-resp">
+                                <p>Their team understood our logistics workflow instantly. The dashboard they built
+                                    now runs our entire operations.</p>
                                 <div class="rating">
                                     <span class="fill">&starf;</span>
                                     <span class="fill">&starf;</span>
@@ -236,106 +300,94 @@
                                     <span class="fill">&starf;</span>
                                     <span>&starf;</span>
                                 </div>
-                                <img src="img/man-image.svg" alt="woman" width="120" height="120" loading="lazy"
-                                    class="woman">
+                                <img src="img/saim.jpg" alt="Saim" width="76" height="76" loading="lazy" class="woman">
                             </div>
                             <div class="rfooter">
-                                <h3>ROBERT DOE</h3>
-                                <p>Businesswoman</p>
+                                <h3>Saim</h3>
+                                <p>Operations Head, Delhi NCR</p>
                             </div>
                         </div>
                     </div>
-                    <div class="col-4 col-t-12">
+                    <div class="col-4 col-t-12 reveal">
                         <div class="review">
                             <div class="rbody">
-                                <img src="img/qutt.svg" alt="qutt" width="76" height="54" loading="lazy" class="img-resp">
-                                <p>Nisl rhoncus mattis rhoncus urna neque viverra. Turpis egestas pretium
-                                    aenean pharetra magna ac placerat vestibulum.</p>
+                                <img src="img/qutt.svg" alt="quote" width="46" height="34" loading="lazy" class="img-resp">
+                                <p>Transparent pricing, clear timelines and a genuinely responsive team. Highly
+                                    recommended for any Indian startup.</p>
                                 <div class="rating">
                                     <span class="fill">&starf;</span>
                                     <span class="fill">&starf;</span>
                                     <span class="fill">&starf;</span>
                                     <span class="fill">&starf;</span>
-                                    <span>&starf;</span>
+                                    <span class="fill">&starf;</span>
                                 </div>
-                                 <img src="img/woman2.svg" alt="woman" width="120" height="120" loading="lazy"
-                                    class="woman">
+                                <img src="img/lalit.jpg" alt="Lalit Yadav" width="76" height="76" loading="lazy" class="woman">
                             </div>
                             <div class="rfooter">
-                                <h3>JULIA DOE</h3>
-                                <p>Businesswoman</p>
+                                <h3>Lalit Yadav</h3>
+                                <p>Co-founder, Pune</p>
                             </div>
-
                         </div>
                     </div>
                 </div>
             </section>
-            <section class="more-projects">
+            <section class="more-projects reveal">
                 <div class="row">
                     <div class="col-6 col-t-12">
-                        <img src="img/projects.svg" alt="project" loading="lazy" class="img-resp">
+                        <img src="img/projects.svg" alt="Featured project" loading="lazy" class="img-resp">
                     </div>
                     <div class="col-6 col-t-12">
                         <div class="heading text-center written">
-                            <h2>Project</h2>
-                            <P id="thathas">Our amazing project that has been completed</P>
+                            <h2>PROJECT</h2>
+                            <p id="thathas">Sampark &mdash; a unified retail POS for Indian kirana stores</p>
                             <div class="project-text">
-                                <p>Turpis cursus in hac habitasse platea dictumst quisque sagittis purus. Ligula
-                                    ullamcorper malesuada proin libero nunc consequat.</p>
-
-                                <p>Dignissim sodales ut eu sem integer vitae justo. Tincidunt tortor aliquam nulla
-                                    facilisi cras.</p>
-                                <a href="">Recent Projects</a>
+                                <p>We designed and built a point-of-sale and inventory system for a chain of 120+
+                                    kirana stores, with offline-first billing and GST-ready invoicing.</p>
+                                <a href="portfolio.html">Recent Projects</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
             <section>
-                <div class="heading team text-center">
+                <div class="heading team text-center reveal">
                     <h2>TEAM</h2>
                     <p>Our certified experts</p>
                 </div>
                 <div class="row">
-                    <div class="col-4">
+                    <div class="col-4 col-t-4 col-p-12 reveal">
                         <div class="team-member text-center active">
-                            <img src="img/worker_image.svg" alt="worker-image" width="380px"
-                                height="250px" loading="lazy" class="img-resp">
-                            <p class="member-name">SEBASTIAN DOE</p>
-                            <p>Code Expert</p>
+                            <img src="img/worker_image.svg" alt="Yash Patil" width="380" height="250" loading="lazy" class="img-resp">
+                            <p class="member-name">YASH PATIL</p>
+                            <p>Founder &amp; Lead Engineer</p>
                             <div class="ftl align-righ">
-                                <img src="img/facebook.svg" alt="facebook" width="10px" height="20px" loading="lazy" class="img-resp">
-                                <img  src="img/tiwitter.svg" alt="tiwitter" width="22px" height="18px"
-                                    loading="lazy" class="img-resp">
-                                <img src="img/linkdin2.svg" alt="linkdin" width="19px" height="18px" loading="lazy" class="img-resp">
+                                <img src="img/facebook.svg" alt="facebook" loading="lazy" class="img-resp">
+                                <img src="img/tiwitter.svg" alt="twitter" loading="lazy" class="img-resp">
+                                <img src="img/linkdin2.svg" alt="linkedin" loading="lazy" class="img-resp">
                             </div>
                         </div>
                     </div>
-                    <div class="col-4">
+                    <div class="col-4 col-t-4 col-p-12 reveal">
                         <div class="team-member text-center">
-                            <img src="img/laptopman.svg" alt="worker-image" width="380px" height="250px"
-                                loading="lazy"  class="img-resp">
-                            <p class="member-name">SEBASTIAN DOE</p>
-                            <p>Design expert</p>
+                            <img src="img/laptopman.svg" alt="Meera Deshmukh" width="380" height="250" loading="lazy" class="img-resp">
+                            <p class="member-name">MEERA DESHMUKH</p>
+                            <p>Lead Product Designer</p>
                             <div class="ftl">
-                                <img src="img/facebook.svg" alt="facebook" width="10px" height="20px" loading="lazy" class="img-resp">
-                                <img src="img/tiwitter.svg" alt="tiwitter" width="22px" height="18px"
-                                    loading="lazy"  class="img-resp">
-                                <img src="img/linkdin.svg" alt="linkdin" width="19px" height="18px" loading="lazy" class="img-resp">
+                                <img src="img/facebook.svg" alt="facebook" loading="lazy" class="img-resp">
+                                <img src="img/tiwitter.svg" alt="twitter" loading="lazy" class="img-resp">
+                                <img src="img/linkdin.svg" alt="linkedin" loading="lazy" class="img-resp">
                             </div>
                         </div>
                     </div>
-                    <div class="col-4">
-                        <div class="team-member text-center ">
-                            <img src="img/coldcoffie.svg" alt="worker-image" width="380px" height="250px"
-                                loading="lazy" class="img-resp">
-                            <p class="member-name">SEBASTIAN DOE</p>
-                            <p>Human resources</p>
+                    <div class="col-4 col-t-4 col-p-12 reveal">
+                        <div class="team-member text-center">
+                            <img src="img/coldcoffie.svg" alt="Arjun Nair" width="380" height="250" loading="lazy" class="img-resp">
+                            <p class="member-name">ARJUN NAIR</p>
+                            <p>Head of Client Success</p>
                             <div class="ftl">
-                                <img src="img/facebook.svg" alt="facebook" width="10px" height="20px" loading="lazy" class="img-resp">
-                                <img src="img/tiwitter.svg" alt="tiwitter" width="22px" height="18px"
-                                    loading="lazy" class="img-resp">
-                                <img src="img/linkdin.svg" alt="linkdin" width="19px" height="18px" loading="lazy" class="img-resp">
+                                <img src="img/facebook.svg" alt="facebook" loading="lazy" class="img-resp">
+                                <img src="img/tiwitter.svg" alt="twitter" loading="lazy" class="img-resp">
+                                <img src="img/linkdin.svg" alt="linkedin" loading="lazy" class="img-resp">
                             </div>
                         </div>
                     </div>
@@ -348,41 +400,55 @@
         <div class="container">
             <footer>
                 <div class="row">
-                    <div class="col-4 ">
-                        <p>Digital experience is always embedded in a physical experience.</p>
+                    <div class="col-4 col-t-6 col-p-12">
+                        <a href="index.html" class="brand">Code<span>With</span>Yash</a>
+                        <p>Digital experience is always embedded in a physical experience. Building dependable
+                            software for Indian businesses since 2014.</p>
+                        <div class="social">
+                            <a href="#" aria-label="Facebook">f</a>
+                            <a href="#" aria-label="Twitter">x</a>
+                            <a href="#" aria-label="Instagram">in</a>
+                            <a href="#" aria-label="LinkedIn">ln</a>
+                        </div>
                     </div>
-                    <div class="col-3">
-                        <h2>Services</h2>
+                    <div class="col-3 col-t-6 col-p-6">
+                        <h2>Company</h2>
                         <ul>
-                            <li><a href="#"></a>Web Hosting</li>
-                            <li><a href="#"></a>Domains</li>
-                            <li><a href="#"></a>Premium Hosting</li>
-                            <li><a href="#"></a>Private Server</li>
-                            <li><a href="#"></a>E-mail Hosting</li>
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="expertise.html">Expertise</a></li>
+                            <li><a href="clients.html">Clients</a></li>
+                            <li><a href="services.html">Services</a></li>
                         </ul>
                     </div>
-                    <div class="col-2">
+                    <div class="col-2 col-t-6 col-p-6">
                         <h2>Services</h2>
                         <ul>
-                            <li>Facebook</li>
-                            <li>Twitter</li>
-                            <li>Instagram</li>
-                            <li>Linkedin</li>
+                            <li><a href="services.html">Web Development</a></li>
+                            <li><a href="services.html">App Development</a></li>
+                            <li><a href="services.html">UI/UX Design</a></li>
+                            <li><a href="services.html">Cloud &amp; DevOps</a></li>
                         </ul>
                     </div>
-                    <div class="col-3">
-                        <h2>Services</h2>
-                        <a href="mailto:emailaddress@mail.com">Eamil us</a>
+                    <div class="col-3 col-t-6 col-p-12">
+                        <h2>Stay updated</h2>
+                        <p style="margin-bottom:14px;">Get product tips and studio news in your inbox.</p>
+                        <form class="newsletter">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit">Join</button>
+                        </form>
                     </div>
                 </div>
             </footer>
             <div class="last">
-                <p>Design with love © Hardik Ramani 2023. All right reserved</p>
-                <p>Claim Privacy Terms</p>
+                <p>Designed &amp; developed with love by <strong>CodeWithYash</strong> &copy; 2026. All rights reserved.</p>
+                <p>Privacy Policy &nbsp;&middot;&nbsp; Terms of Service</p>
             </div>
         </div>
     </div>
 
+    <button class="to-top" aria-label="Back to top">&uarr;</button>
+    <script src="script.js"></script>
 </body>
 
 </html>
